@@ -9,7 +9,7 @@
 
 - [ED Browser Nedir?](#ed-browser-nedir)
 - [Kurulum, Portable ve Veri Kayıt Konumları](#kurulum-portable-ve-veri-kayıt-konumları)
-- [İlk Başlangıç ve Sürümler](#ilk-başlangıç-ve-sürümler)
+- [İlk Başlangıç ve Sürümler](#i̇lk-başlangıç-ve-sürümler)
 - [Sekmeler, Dikey Sekmeler ve Oturum Kurtarma](#sekmeler-dikey-sekmeler-ve-oturum-kurtarma)
 - [Bölünmüş Ekran (Split View)](#bölünmüş-ekran-split-view)
 - [Adres Çubuğu (Omnibox) ve Yakınlaştırma](#adres-çubuğu-omnibox-ve-yakınlaştırma)
