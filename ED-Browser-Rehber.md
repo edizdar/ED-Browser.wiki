@@ -1,293 +1,273 @@
-# 📖 ED Browser — Kullanım Kılavuzu
+# 📖 ED Browser v5.0.1 — Kullanım Kılavuzu & Rehber
 
-> Reklam yok, izleme yok, gereksiz özellik yok. Chromium motoruyla tam uyumlu, tamamen senin kontrolünde bir tarayıcı.
+> **Reklam yok, izleme yok, telemetri yok, gereksiz RAM tüketimi yok.**  
+> **WinForms (.NET 10) + Chromium (Edge WebView2)** motoruyla tam web uyumlu; **Yeniden Başlatmasız Anlık VPN + Kill Switch**, **Bölünmüş Ekran**, **Dikey Sekmeler & Sekme Grupları**, **Oturum Kurtarma**, **Chrome/Edge Eklenti Mağazası** ve **Ultra Düşük RAM Yönetimi** sunan açık kaynak Windows tarayıcısı.
 
 ---
 
 ## İçindekiler
 
 - [ED Browser Nedir?](#ed-browser-nedir)
-- [İlk Başlangıç](#ilk-başlangıç)
-- [Sekmeler](#sekmeler)
-- [Adres Çubuğu](#adres-çubuğu)
+- [Kurulum, Portable ve Veri Kayıt Konumları](#kurulum-portable-ve-veri-kayıt-konumları)
+- [İlk Başlangıç ve Sürümler](#ilk-başlangıç-ve-sürümler)
+- [Sekmeler, Dikey Sekmeler ve Oturum Kurtarma](#sekmeler-dikey-sekmeler-ve-oturum-kurtarma)
+- [Bölünmüş Ekran (Split View)](#bölünmüş-ekran-split-view)
+- [Adres Çubuğu (Omnibox) ve Yakınlaştırma](#adres-çubuğu-omnibox-ve-yakınlaştırma)
 - [Yer İmleri](#yer-i̇mleri)
-- [İndirme Yöneticisi](#i̇ndirme-yöneticisi)
-- [Geçmiş](#geçmiş)
-- [Reklam Engelleyici](#reklam-engelleyici)
-- [Gizli Mod](#gizli-mod)
+- [Tek Tıkla Anlık VPN, Bölge Filtresi ve Kill Switch](#tek-tıkla-anlık-vpn-bölge-filtresi-ve-kill-switch)
+- [Gizlilik Kalkanı ve Reklam Engelleyici](#gizlilik-kalkanı-ve-reklam-engelleyici)
+- [Chromium Eklenti Mağazası](#chromium-eklenti-mağazası)
+- [RAM Yönetimi ve Görev Yöneticisi](#ram-yönetimi-ve-görev-yöneticisi)
+- [Okuyucu Modu, Medya Merkezi ve PiP](#okuyucu-modu-medya-merkezi-ve-pip)
+- [Çoklu Kullanıcı Profilleri](#çoklu-kullanıcı-profilleri)
 - [Şifre Yöneticisi](#şifre-yöneticisi)
-- [Ekran Görüntüsü](#ekran-görüntüsü)
-- [Yakınlaştırma](#yakınlaştırma)
-- [Sayfada Ara](#sayfada-ara)
-- [Tam Ekran](#tam-ekran)
-- [Tema ve Görünüm](#tema-ve-görünüm)
-- [Performans Ayarları](#performans-ayarları)
-- [İçe Aktarım](#i̇çe-aktarım)
-- [Varsayılan Tarayıcı](#varsayılan-tarayıcı)
+- [Geliştirici Araçları (CDP DevTools)](#geliştirici-araçları-cdp-devtools)
+- [Geçmiş, İndirmeler, Ekran Görüntüsü ve Görünüm](#geçmiş-i̇ndirmeler-ekran-görüntüsü-ve-görünüm)
 - [Klavye Kısayolları](#klavye-kısayolları)
 
 ---
 
 ## ED Browser Nedir?
 
-ED Browser, **Electron.js** teknolojisiyle geliştirilen, Windows için tasarlanmış ücretsiz bir masaüstü web tarayıcısıdır. Google Chrome ile aynı **Chromium motorunu** kullandığı için tüm web siteleri sorunsuz açılır.
+ED Browser, v4/v5 nesliyle birlikte ağır Electron.js yapısından çıkıp **saf yerel WinForms (.NET 10, GDI+)** arayüze ve sistemdeki **Chromium (Microsoft Edge WebView2)** motoruna geçirilmiş ultra hafif bir Windows tarayıcısıdır.
 
-| | |
-|---|---|
-| ✅ **Ne yapabilirsin?** | Web'de gezinmek, video izlemek, dosya indirmek, yer imi kaydetmek, şifreleri yönetmek, ekran görüntüsü almak |
-| 🛡️ **Ne farklı?** | Reklam engelleyici yerleşik, şifreler yerel şifreli saklanır, gizli mod kapanınca tüm izleri siler, hiçbir veri buluta gitmez |
-
-> 💡 Chrome veya Firefox kullanıyorsan yer imlerini ve şifrelerini ED Browser'a kolayca aktarabilirsin.
-
----
-
-## İlk Başlangıç
-
-**1. Kurulum**
-`ED Browser Setup.exe` dosyasını çalıştır. Kurulum sihirbazını takip et. Masaüstüne ve Başlat menüsüne kısayol otomatik eklenir.
-
-**2. Ana sayfa ayarla**
-Sağ üstteki ⚙️ Ayarlar butonuna tıkla. "Ana Sayfa" alanına istediğin adresi yaz ve **Kaydet**'e bas.
-
-**3. Diğer tarayıcıdan geçiş** *(isteğe bağlı)*
-Ayarlar → **Diğer Tarayıcıdan İçe Aktar** ile Chrome/Edge/Firefox yer imlerini ve şifrelerini aktarabilirsin.
-
-**4. Varsayılan tarayıcı yap** *(isteğe bağlı)*
-Ayarlar → **Windows Varsayılan Tarayıcı Yap** butonuna tıkla. Açılan Windows ayarlarından ED Browser'ı seç.
+| Özellik | Değer |
+| :--- | :--- |
+| **Motor & Arayüz** | WinForms (.NET 10) + Chromium (Edge WebView2 Runtime) |
+| **Kurulum Dosyası (Setup)** | `ED.Browser.Setup.5.0.1.exe` (**~3,76 MB**) |
+| **Taşınabilir Dosya (Portable)** | `ED.Browser.5.0.1.Portable.exe` (**~2,77 MB**) |
+| **Gereksinimler** | Windows 10/11 (x64), Edge WebView2 Runtime, .NET 10 Desktop Runtime (x64) |
+| **Telemetri** | **Sıfır** — geliştiriciye veya üçüncü taraflara kullanım verisi gönderilmez ([PRIVACY.md](https://github.com/edizdar/ED-Browser/blob/main/PRIVACY.md)) |
 
 ---
 
-## Sekmeler
+## Kurulum, Portable ve Veri Kayıt Konumları
 
-Birden fazla web sitesini aynı anda açık tutabilirsin. Her sekme bağımsız çalışır.
+### Ayarlar ve yer imleri her açılışta sıfırlanır mı?
 
-| İşlem | Yöntem |
-|---|---|
-| Yeni sekme aç | `＋` butonuna tıkla veya `Ctrl+T` |
-| Sekme kapat | `×` butonuna tıkla veya `Ctrl+W` |
-| Sekmeler arası geçiş | Sekmeye tıkla veya `Ctrl+1`...`9` |
-| Yeni sekmede aç | Linke sağ tıkla → **Bağlantıyı Yeni Sekmede Aç** |
+**Hayır, sıfırlanmaz.** Hem **Setup (Kurulum)** hem de **Portable (Taşınabilir)** sürüm yaptığınız tüm ayarları, yer imlerini, şifreleri, eklentileri, açık sekmeleri ve site oturumlarını (çerezleri) diske kalıcı olarak kaydeder. Tarayıcıyı kapatıp tekrar açtığınızda tüm verileriniz kaldığı yerden yüklenir.
+
+### 1. Setup (Kurulum) Sürümü Nereye Kaydeder?
+
+- `ED.Browser.Setup.5.0.1.exe` varsayılan olarak programı **`%LOCALAPPDATA%\EDBrowser`** klasörüne kurar ve yanına `installed.flag` adlı işaret dosyasını yazar.
+- Tarayıcı bu işareti gördüğünde tüm kişisel profil verilerinizi şu klasörde saklar:
+  ```text
+  %LOCALAPPDATA%\EDBrowser4
+  (C:\Users\<KullanıcıAdınız>\AppData\Local\EDBrowser4)
+  ```
+- **Güncelleme yaparken veriler silinir mi?** Hayır. Yeni sürüm Setup çalıştırıldığında yalnızca `ED Browser.exe`, `installed.flag` ve `Uninstall.exe` güncellenir; `%LOCALAPPDATA%\EDBrowser4` klasörüne dokunulmaz.
+- **Kaldırırken veriler silinir mi?** `Uninstall.exe` ekranındaki **"Kişisel profil verilerini (%LOCALAPPDATA%\EDBrowser4) de sil"** kutucuğu varsayılan olarak **işaretsizdir**; özellikle işaretlemediğiniz sürece yer imleriniz ve ayarlarınız korunur.
+
+### 2. Portable (Taşınabilir) Sürüm Nereye Kaydeder?
+
+- Portable sürümde `installed.flag` bulunmaz. Açılışta kendi `.exe` dosyasının bulunduğu klasörde yazma izni olup olmadığı kontrol edilir:
+  - **Normal yazılabilir klasörlerde (USB bellek, Masaüstü, `D:\...` vb.):** Tüm veriler `.exe` dosyasının hemen yanındaki **`EDBrowserData\`** klasörüne kaydedilir:
+    ```text
+    <Portable_EXE_Klasörü>\EDBrowserData\
+    ```
+  - **Salt okunur veya yazma korumalı klasörlerde** (ör. yönetici izni isteyen `Program Files` veya kilitli medya): Verilerin kaybolmaması için otomatik olarak `%LOCALAPPDATA%\EDBrowser4` klasörüne düşer.
+- **Taşıma ve Güncelleme İpucu:**
+  - Portable `.exe`'yi başka bir klasöre veya USB'ye taşırken yanındaki **`EDBrowserData`** klasörünü de birlikte taşırsanız tüm yer imleriniz ve ayarlarınız sizinle gelir.
+  - Sadece `.exe` dosyasını boş bir klasöre kopyalarsanız o klasörde yeni (boş) bir `EDBrowserData` oluşur.
+  - Yeni Portable sürümüne geçerken eski `.exe`'yi yenisiyle değiştirip `EDBrowserData` klasörünü aynı yerde bırakmanız yeterlidir.
+
+### 3. Veri Klasöründe Neler Saklanır?
+
+| Dosya / Klasör | İçerik |
+| :--- | :--- |
+| `settings.json` | Tüm tarayıcı ayarları (tema, arama motoru, RAM/uyku limitleri, DoH, VPN/Proxy, Reklam Engelleyici vb.) |
+| `bookmarks.json` | Yer imleri, klasörler ve sürükle-bırak sıralaması |
+| `history.json` | Gezinme geçmişi (son 2000 kayıt) |
+| `passwords.json` + `vault.key` | Kayıtlı şifreler (**AES-256-GCM** + **Windows DPAPI** ile kullanıcıya özel şifreli) |
+| `extensions.json` + `Extensions\` | Yüklenen Chromium eklentileri |
+| `session.json` | Açık sekmeler, sabitli sekmeler ve sekme grupları (Oturum Kurtarma için) |
+| `shortcuts.json` | Yeni Sekme sayfasındaki hızlı kısayollar |
+| `downloads.json` | İndirme geçmişi kayıtları |
+| `adblock_remote.txt` | Güncellenen uzak reklam/izleyici filtre listesi |
+| `WebView2Cache\` | Web sitelerinin çerezleri, açık hesap oturumları ve sayfa önbelleği |
+| `Favicons\` | Önbelleğe alınmış site simgeleri |
+| `Profiles\<profil_id>\` | Ek profiller oluşturulduğunda her profilin izole veri klasörü |
+
+### 4. Kayıt İstisnaları
+
+- **Gizli Pencere (`Ctrl+Shift+P`):** `IsInPrivateModeEnabled` + geçici profil klasörü ile açılır; pencere kapatıldığında geçici klasör diskten silinir ve hiçbir geçmiş, çerez, şifre veya ayar kaydedilmez.
+- **Çıkışta Geçmişi Temizle:** Varsayılan olarak **kapalıdır**. Ayarlar → Gizlilik & Ağ içinden açarsanız tarayıcı kapanırken yalnızca gezinme geçmişi temizlenir; yer imleriniz, şifreleriniz ve ayarlarınız korunur.
 
 ---
 
-## Adres Çubuğu
+## İlk Başlangıç ve Sürümler
 
-Adres çubuğuna hem web adresi hem de arama terimi yazabilirsin. Adres değilse otomatik olarak seçtiğin arama motorunda arama yapar.
+1. **İndirme:** [GitHub Releases](https://github.com/edizdar/ED-Browser/releases/latest) sayfasından `ED.Browser.Setup.5.0.1.exe` (kurulum) veya `ED.Browser.5.0.1.Portable.exe` (taşınabilir) dosyasını indirin.
+2. **Ana Sayfa ve Arama Motoru:** Sağ üstteki **`⋮` Menü → Ayarlar** (veya sol kenar çubuğu) üzerinden ana sayfanızı ve arama motorunuzu seçin.
+3. **Diğer Tarayıcıdan Geçiş:** Ayarlar veya İçe Aktarım üzerinden Chrome/Edge/Firefox yer imlerini (HTML) ve Chrome/Edge şifrelerini (CSV) içe aktarın.
+4. **Varsayılan Tarayıcı:** Ayarlar → **Windows Varsayılan Tarayıcı Yap** adımıyla sistem bağlantılarının ED Browser'da açılmasını sağlayabilirsiniz.
+5. **Uygulama İçi Güncelleme:** Tarayıcı başlangıçta (Ayarlar'dan kapatılabilir) veya **Güncellemeleri Denetle** butonuyla GitHub Releases üzerinden yeni sürüm kontrolü yapar ve tek tıkla indirip günceller.
 
-**Sağ tık menüsü:**
-- 📋 **Yapıştır** — panodakini yazar
-- 🚀 **Yapıştır ve Git** — yapıştırıp otomatik açar
-- Kes, Kopyala, Tümünü Seç, Temizle
+---
 
-**Kilit ikonu:**
-| İkon | Anlam |
-|---|---|
-| 🔒 | HTTPS — güvenli bağlantı |
-| ⚠️ | HTTP — şifresiz bağlantı |
-| 🌐 | Yerel sayfa veya yeni sekme |
+## Sekmeler, Dikey Sekmeler ve Oturum Kurtarma
+
+- **Oturum Kurtarma:** Varsayılan olarak aktiftir (`RestoreSessionOnStartup`). Tarayıcı kapatılıp açıldığında son açık sekmeler, sabitli sekmeler ve sekme grupları RAM tüketmeyen pasif (`0 MB`) modda geri getirilir; tıkladığınız sekme anında yüklenir.
+- **Dikey Sekmeler (`Ctrl+Shift+V`):** Sekme sayınız arttığında sol kenarda katlanabilir dikey sekme paneline geçebilirsiniz.
+- **Renkli Sekme Grupları & Sabitleme:** Sekmeye sağ tıklayarak sekme grubu rengi/adı atayabilir, sekmeyi sabitleyebilir veya sesini kapatabilirsiniz (`🔊 / 🔇`).
+- **Kapalı Sekmeyi Yeniden Aç:** `Ctrl+Shift+T` ile yanlışlıkla kapattığınız son sekmeyi geri getirebilirsiniz.
+
+---
+
+## Bölünmüş Ekran (Split View)
+
+- **`Ctrl+Shift+X`** kısayolu veya araç çubuğundaki Bölünmüş Ekran butonu ile tek pencere içinde iki web sayfasını yan yana görüntüleyebilirsiniz.
+- Sağ/sol bölmeler arası odak geçişi ve konum değiştirme desteklenir; araştırma, karşılaştırma veya video izlerken not alma için idealdir.
+
+---
+
+## Adres Çubuğu (Omnibox) ve Yakınlaştırma
+
+- **Canlı Otomatik Tamamlama:** Adres yazarken odak çalmayan açılır listede yer imleriniz, geçmiş eşleşmeleri ve arama önerileri anlık listelenir.
+- **Site Güvenlik & İstisna Menüsü (Kilit İkonu):**
+  - 🔒 HTTPS güvenli bağlantı / ⚠️ HTTP bağlantı / 🌐 Yeni Sekme durumu gösterir.
+  - Kilit ikonuna tıklayarak yalnızca o site için **Reklam Engelleyiciyi Duraklatabilir** veya **HTTPS-Only İstisnası** ekleyebilirsiniz.
+- **Yakınlaştırma Kontrolleri:** Adres çubuğunun hemen yanında yer alan **`− %100 +`** kontrolleriyle veya `Ctrl++` / `Ctrl+-` / `Ctrl+0` kısayollarıyla sayfa ölçeğini anlık değiştirebilirsiniz.
 
 ---
 
 ## Yer İmleri
 
-**Yer imi ekle:**
-Adres çubuğundaki ☆ yıldız butonuna tıkla veya `Ctrl+D`. Başlık ve klasör seçip kaydet.
-
-**Klasörle düzenle:**
-Yer imi eklerken klasör seçebilir veya 📁 Yeni butonuyla yeni klasör oluşturabilirsin.
-
-**Düzenle ve taşı:**
-Yer imi çubuğundaki veya paneldeki öğelere sağ tıkla → **Düzenle** veya **Sil**. Panel içinde sürükle-bırak ile taşıyabilirsin.
-
-> 💡 Yer imi çubuğunu `Ctrl+Shift+B` ile göster/gizle yapabilirsin.
+- **Ekleme & Klasör Oluşturma:** Adres çubuğundaki ☆ yıldız ikonuna tıklayın veya `Ctrl+D` kullanın. Doğrudan açılan pencereden **`+ Yeni Klasör`** oluşturabilirsiniz.
+- **Sürükle-Bırak Yer İmi Çubuğu:** Doğrudan fare yakalamalı özel `BookmarkBarControl` sayesinde yer imlerini çubuk üzerinde pürüzsüzce sürükleyip sıralayabilir, klasörlerin içine taşıyabilir ve taşan öğelere `»` menüsünden ulaşabilirsiniz.
+- **Yer İmleri Paneli & Çubuğu:** `Ctrl+Shift+O` ile yönetim panelini açın, `Ctrl+Shift+B` ile yer imi çubuğunu gösterip gizleyin. HTML içe/dışa aktarma desteklenir.
 
 ---
 
-## İndirme Yöneticisi
+## Tek Tıkla Anlık VPN, Bölge Filtresi ve Kill Switch
 
-Dosya indirince masaüstünde bildirim çıkar. Tüm indirmeleri takip etmek için ⬇ butonuna veya `Ctrl+Shift+J`'ye bas.
+ED Browser, tarayıcıyı **yeniden başlatmaya gerek kalmadan** yerel `LocalVpnRouterService` (`127.0.0.1` HTTP/CONNECT & SOCKS5) yönlendiricisi üzerinden çalışan bir VPN & tünel merkezine sahiptir. Adres çubuğundaki **`VPN`** rozetinden açılır:
 
-| Buton | İşlev |
-|---|---|
-| 📂 Aç | İndirilen dosyayı doğrudan aç |
-| 📁 Klasörde Göster | Dosyanın bulunduğu klasörü aç |
+### 5 Farklı Bağlantı Yöntemi
 
-> 💡 Sayfadaki bir resme sağ tıkla → **Resmi İndir** ile doğrudan görsel indirebilirsin.
+1. **Yerleşik Canlı Ücretsiz Sunucular (`Sunucu Bul`):**
+   - GeoNode ve ProxyScrape üzerinden çekilen röleleri **`google.com/generate_204`** + **`cloudflare.com/cdn-cgi/trace`** ikili HTTPS doğrulamasından geçirir; bozuk/kısıtlı düğümleri eler.
+   - **Bölge Filtresi (`Tümü / EU / US / AS`):** İstediğiniz bölgeye göre sunucu arayabilirsiniz.
+   - **Otomatik Failover:** Aktif ücretsiz röle yanıt vermezse sıradaki doğrulanmış yedek sunucuya otomatik geçer ve rozeti günceller.
+2. **Cloudflare WARP (`127.0.0.1:40000`):** Sistemde yerel SOCKS5 modunda çalışan Cloudflare WARP varsa tek anahtarla bağlanır (`WARP ✓`).
+3. **Tor Ağı (`127.0.0.1:9050` / `9150`):** Sistemde Tor servisi veya Tor Browser açıksa trafiği Tor tünelinden geçirir (`TOR ✓`).
+4. **Özel VPN / SOCKS5 / HTTPS Profilleri (`+ Ekle`):** Kendi WireGuard/OpenVPN SOCKS5 köprünüzü, SSH tünelinizi veya kullanıcı adı/şifre korumalı proxy sunucunuzu kaydedip **`IP Test Et`** ile çıkış IP/ülkesini doğrulayabilirsiniz.
+5. **Chrome Web Store VPN Eklentileri:** Paneldeki **`VPN Eklentisi`** kısayoluyla Chrome Web Store'daki VPN uzantılarını kurabilirsiniz.
 
----
+### Canlı Hız & VPN Kill Switch
 
-## Geçmiş
+- Panel içinde anlık **`↓ / ↑ KB/s`** aktarım hızı izlenir.
+- **VPN Kill Switch** açıkken aktif VPN tüneli düşerse gerçek IP sızmasını önlemek için istekler `503` ile kesilir.
 
-🕐 butonuna tıkla. Son 200 ziyaret listelenir. Bir öğeye tıklayarak o sayfaya gidebilirsin.
-
-**Geçmişi temizle:** Geçmiş panelindeki **Temizle** butonu ile tüm geçmişi sil.
-
-> Gizli modda gezinen sayfalar geçmişe kaydedilmez.
-
----
-
-## Reklam Engelleyici
-
-Reklam engelleyici **varsayılan olarak açıktır**. 30'dan fazla reklam ağını otomatik olarak engeller.
-
-**Açma/Kapama:** Ayarlar → Gizlilik & Güvenlik → Reklam Engelleyici toggle'ı
-
-**Engellenenler:** Google Ads, Facebook Ads, Taboola, Outbrain, Criteo ve daha fazlası.
-
-> ⚠️ Bazı siteler reklam engelleyici tespit edip içerik göstermeyebilir. Bu durumda geçici olarak kapatabilirsin.
+> ⚠️ **Şeffaflık Notu:** Ücretsiz topluluk röleleri IP/konum değiştirme ve HTTPS şifreli erişim için uygundur; ancak üçüncü taraf kamuya açık röleler sıfır-kayıt (no-log) garantisi vermediğinden bankacılık veya hassas hesaplar için kendi özel VPN profilinizi, Cloudflare WARP'ı veya Tor'u tercih etmeniz önerilir ([PRIVACY.md](https://github.com/edizdar/ED-Browser/blob/main/PRIVACY.md)).
 
 ---
 
-## Gizli Mod
+## Gizlilik Kalkanı ve Reklam Engelleyici
 
-Gizli modda gezinirken hiçbir şey kaydedilmez. Pencere kapandığında tüm çerezler, geçmiş ve oturum bilgileri otomatik silinir.
+| Katman | Açıklama |
+| :--- | :--- |
+| **Dinamik Reklam & İzleyici Engelleyici** | 150+ yerleşik alan adı + `Ayarlar → Gizlilik & Ağ` üzerinden güncellenebilen **Peter Lowe / EasyList** kuralları (`204 Blocked`). |
+| **Kozmetik CSS Gizleme** | Engellenen reklamlardan kalan boş kutuları ve konteynerleri sayfadan gizler. |
+| **HTTPS-Only Modu** | Harici `http://` bağlantıları otomatik `https://` yapar (SSL desteklemeyen yerel IP ve istisna sitelerde güvenli geri dönüşlü). |
+| **URL İzleyici Temizleyici** | Adreslerden `utm_*`, `fbclid`, `gclid`, `dclid`, `yclid`, `msclkid`, `mc_cid`, `mc_eid`, `igshid`, `si`, `mkt_tok` etiketlerini otomatik temizler. |
+| **WebRTC IP Sızıntı Koruması** | `--force-webrtc-ip-handling-policy=disable_non_proxied_udp` ve `--enforce-webrtc-ip-permission-check` ile VPN altında yerel IP sızıntısını önler. |
+| **Parmak İzi & GPC/DNT** | İsteklere `DNT: 1` ve `Sec-GPC: 1` başlıkları ekler, `navigator.globalPrivacyControl = true` tanımlar ve `getBattery()` API'sini kapatır. |
+| **Şifreli DNS (DoH)** | **Cloudflare (`1.1.1.1`)** (varsayılan), **Quad9 (`9.9.9.9`)**, **AdGuard DNS** veya Kapalı. |
+| **Tarama Verilerini Temizle** | `Ctrl+Shift+Del` ile geçmiş, önbellek, çerez ve oturum verilerini seçerek temizleyin. |
 
-**Nasıl açılır:** 🕵️ butonu veya `Ctrl+Shift+P`
+---
 
-**Ne silinir:** Çerezler, oturum bilgileri, geçici dosyalar ve sayfa önbelleği.
+## Chromium Eklenti Mağazası
 
-> 💡 Aynı sitede iki farklı hesapla oturum açmak için bir sekmeyi normal, diğerini gizli modda aç.
+- `CoreWebView2` eklenti altyapısı sayesinde **`Ctrl+Shift+E`** veya araç çubuğundaki Eklentiler butonundan gerçek Chromium eklentileri yönetilebilir:
+  - **Chrome Web Store** ve **Microsoft Edge Add-ons** sayfalarında üstte tek tıkla **`ED Browser'a Ekle`** çubuğu belirir.
+  - Yerel **`.crx` (CRX2/CRX3)**, **`.zip`** paketleri veya açık eklenti klasörü yüklenebilir.
+  - Yüklenen eklentilerin popup ikonları araç çubuğunda görünür ve buradan açılabilir.
+
+---
+
+## RAM Yönetimi ve Görev Yöneticisi
+
+ED Browser düşük RAM tüketimi için çok katmanlı bellek yönetimi uygular:
+
+- **Pasif Sekme Bellek Kısıtlama:** Arka plandaki sekmelerde `MemoryUsageTargetLevel.Low` uygulanır ve renderer süreç limiti ayarlanabilir (`RendererProcessLimit`: `1–8`, varsayılan `2`).
+- **Otomatik Sekme Uyutma (`💤`):** Varsayılan **2 dakika** (`1–120 dk`) kullanılmayan sekmeler `TrySuspendAsync()` ile uyutulur.
+- **Derin Boşaltma (`❄️`):** Varsayılan **10 dakika** (`2–240 dk`) pasif kalan sekmelerin WebView belleği tamamen boşaltılır (`0 MB`); sekmeye tıkladığınızda geri yüklenir.
+- **Canlı `⚡ RAM` Göstergesi:** Araç çubuğundan toplam bellek kullanımını görebilir ve tek tıkla manuel bellek temizliği yapabilirsiniz.
+- **Görev Yöneticisi (`Shift+Esc`):** Her sekmenin/sürecin RAM & CPU durumunu görüntüleyip tek tıkla uyutabilir veya kapatabilirsiniz.
+
+---
+
+## Okuyucu Modu, Medya Merkezi ve PiP
+
+- **Okuyucu Modu (`Ctrl+Alt+R`):** Makale ve haber sayfalarındaki menü, yan çubuk ve dikkat dağıtıcı öğeleri temizleyerek sade okuma görünümü sunar.
+- **Medya Merkezi & PiP:** Araç çubuğundaki medya kontrolünden arka planda ses çalan sekmeleri yönetebilir, videoları **Resim İçinde Resim (Picture-in-Picture)** penceresine alabilirsiniz.
+
+---
+
+## Çoklu Kullanıcı Profilleri
+
+- Araç çubuğundaki **Profil Seçici** üzerinden veya `--profile <ad>` başlangıç parametresiyle iş, kişisel veya test amaçlı tamamen izole profiller açabilirsiniz.
+- Her profil kendi `Profiles\<profil_id>\` klasöründe ayrı çerez, yer imi, şifre, geçmiş ve eklenti seti taşır.
 
 ---
 
 ## Şifre Yöneticisi
 
-Şifreler **AES-256 şifreleme** ile yerel olarak saklanır. Hiçbir şifre internete veya buluta gitmez.
-
-**Şifre kaydet:**
-🔐 butonu → **＋ Şifre Ekle** → Site adı, kullanıcı adı ve şifreyi gir.
-
-**Otomatik doldurma:**
-Kayıtlı bir siteye gittiğinde altta **"Doldur"** butonu çıkar. Tıklayınca kullanıcı adı ve şifre otomatik doldurulur.
-
-**Chrome/Edge'den aktar:**
-1. Chrome/Edge: Ayarlar → Şifreler → Dışa Aktar → CSV kaydet
-2. ED Browser: 📥 İçe Aktar → Şifre CSV Dosyası Seç
+- Kaydedilen şifreler **AES-256-GCM** ile `passwords.json` dosyasına yazılır; anahtar (`vault.key`) her Windows kullanıcısı için **Windows DPAPI (`ProtectedData`)** ile yerel olarak şifrelenir. Hiçbir şifre buluta gönderilmez.
+- **Otomatik Doldurma:** Kayıtlı site açıldığında kullanıcı adı ve şifre tek tıkla doldurulabilir.
+- **İçe Aktarma:** Chrome/Edge üzerinden dışa aktarılan şifre `.csv` dosyaları doğrudan içe aktarılabilir.
 
 ---
 
-## Ekran Görüntüsü
+## Geliştirici Araçları (CDP DevTools)
 
-📷 butonu veya `Ctrl+Shift+S` ile ekran görüntüsü al.
+**`F12`**, **`Ctrl+Shift+I`** veya sayfa sağ tık → **İncele** ile açılan yerleşik DevTools paneli `CoreWebView2` Chrome DevTools Protocol (CDP) kullanır:
 
-| Seçenek | Açıklama |
-|---|---|
-| 📄 Tüm sayfa | Görünür sayfanın tamamı — "Farklı Kaydet" dialogu açılır |
-| ✂️ Alan seç | Ekran kararır, fareyle alan çiz, sadece seçilen alan kaydedilir |
-
----
-
-## Yakınlaştırma
-
-| Kısayol | İşlev |
-|---|---|
-| `Ctrl++` | Yakınlaştır |
-| `Ctrl+-` | Uzaklaştır |
-| `Ctrl+0` | %100 sıfırla |
-
-Toolbar'daki `－` **100%** `＋` butonlarıyla da kontrol edilebilir.
+- **Öğeler:** Canlı DOM ağacı, hesaplanan stiller ve anlık CSS düzenleme
+- **Öğe Seçici (`Ctrl+Shift+C`):** Sayfadan doğrudan HTML öğesi seçme
+- **Konsol (JS REPL):** Etkileşimli JavaScript çalıştırma ve log takibi
+- **Ağ:** İstek/yanıt başlık ve gövde inceleme, önbellek devre dışı bırakma
+- **Depo:** Çerezler, `LocalStorage`, `SessionStorage` görüntüleme/temizleme
+- **Kaynak (`Ctrl+U`):** Sayfa kaynak kodu
+- **Cihaz Emülasyonu & Konumlandırma:** Mobil/tablet ekran boyutları; sağa, alta veya harici tam Chromium DevTools penceresine yerleştirme
 
 ---
 
-## Sayfada Ara
+## Geçmiş, İndirmeler, Ekran Görüntüsü ve Görünüm
 
-`Ctrl+F` ile sayfanın altında arama çubuğu açılır.
-
-- **▲** Önceki eşleşme
-- **▼** Sonraki eşleşme
-- **ESC** veya **✕** — Kapat
-
----
-
-## Tam Ekran
-
-| İşlem | Kısayol |
-|---|---|
-| Tam ekrana gir | `F11` veya ⛶ butonu |
-| Tam ekrandan çık | `F11` veya `ESC` |
-
----
-
-## Tema ve Görünüm
-
-Ayarlar → Tema:
-
-| Tema | Açıklama |
-|---|---|
-| 🌑 Karanlık | Varsayılan — göz yorgunluğunu azaltır |
-| ☀️ Aydınlık | Açık arka plan — gündüz kullanımı için |
-
----
-
-## Performans Ayarları
-
-| Ayar | Öneri | Açıklama |
-|---|---|---|
-| ⚡ Donanım İvmesi (GPU) | Açık | Grafik işlemlerini GPU'ya yükler |
-| 🔋 Arka Plan Sekme Kısıtla | Açık | Pasif sekmeleri yavaşlatır, RAM tasarrufu sağlar |
-| 🖼️ Resimleri Yükle | Açık | Kapalıyken sayfalar görselsiz yüklenir, yavaş internet için |
-
----
-
-## İçe Aktarım
-
-📥 butonu veya Ayarlar → **Diğer Tarayıcıdan İçe Aktar**
-
-**Yer İmleri (HTML):**
-- Chrome/Edge: Ayarlar → Yer İmleri → Yer İmlerini Dışa Aktar
-- Firefox: Yer İmleri → Tüm Yer İmlerini Göster → HTML olarak dışa aktar
-
-**Şifreler (CSV):**
-- Chrome/Edge: Ayarlar → Otomatik Doldurma → Şifreler → Dışa Aktar
-
-> ⚠️ Şifre CSV dosyası hassastır. Aktarımdan sonra orijinal dosyayı sil.
-
----
-
-## Varsayılan Tarayıcı
-
-1. Ayarlar → **Windows Varsayılan Tarayıcı Yap** butonuna tıkla
-2. Açılan Windows Ayarlar sayfasında **ED Browser**'ı bul
-3. Seç — artık linklere tıklayınca ED Browser açılır
+- **Modern `⋮` Menü & Sol Kenar Çubuğu (`Ctrl+Shift+L`):** Opera/Yandex tarzı isteğe bağlı sol kenar çubuğu; sayfa alanına tıklanınca otomatik kapanan modern `⋮` menüsü.
+- **Ekran Görüntüsü (`Ctrl+Shift+S`):** Araç çubuğundan tek tıkla tüm sayfa veya seçili alan olarak kaydetme.
+- **Sayfada Ara (`Ctrl+F`) & Kaydet (`Ctrl+S` / PDF) & Yazdır (`Ctrl+P`):** Sayfa içi arama, HTML/PDF olarak kaydetme ve yazdırma.
+- **Tam Ekran (`F11` / `ESC`):** Araç çubuğundaki Tam Ekran butonu veya `F11`.
+- **Geçmiş (`Ctrl+H`):** Anlık arama, tekil kayıt silme ve sağ tıkla *"Bu Sitenin Tüm Geçmişini Sil"* desteği (son 2000 kayıt).
+- **İndirme Yöneticisi (`Ctrl+Shift+J`):** Aç, Klasörde Göster ve görsellere sağ tıkla indirme desteği.
+- **Tema:** Karanlık (varsayılan) ve Aydınlık tema desteği.
 
 ---
 
 ## Klavye Kısayolları
 
-### Sekmeler
 | Kısayol | İşlev |
-|---|---|
-| `Ctrl+T` | Yeni sekme aç |
-| `Ctrl+W` | Aktif sekmeyi kapat |
-| `Ctrl+1` ... `Ctrl+9` | O numaralı sekmeye geç |
-
-### Gezinme
-| Kısayol | İşlev |
-|---|---|
-| `F5` / `Ctrl+R` | Sayfayı yenile |
-| `Ctrl+L` | Adres çubuğuna odaklan |
-| `Alt+←` | Geri git |
-| `Alt+→` | İleri git |
-
-### Yer İmleri
-| Kısayol | İşlev |
-|---|---|
-| `Ctrl+D` | Yer imi ekle / kaldır |
-| `Ctrl+Shift+B` | Yer imi çubuğu göster/gizle |
-
-### Araçlar
-| Kısayol | İşlev |
-|---|---|
-| `Ctrl+F` | Sayfada ara |
-| `Ctrl+P` | Sayfayı yazdır |
-| `Ctrl+Shift+J` | İndirilenler paneli |
-| `Ctrl+Shift+S` | Ekran görüntüsü al |
-| `Ctrl+Shift+P` | Gizli mod penceresi aç |
-| `Ctrl++` / `Ctrl+-` | Yakınlaştır / Uzaklaştır |
-| `Ctrl+0` | Zoom sıfırla (%100) |
-| `F11` / `ESC` | Tam ekran aç/kapat |
-| `F12` | Geliştirici araçları |
+| :--- | :--- |
+| `Ctrl+T` / `Ctrl+W` / `Ctrl+Shift+T` | Yeni sekme / Sekmeyi kapat / Kapalı sekmeyi yeniden aç |
+| `Ctrl+N` / `Ctrl+Shift+P` | Yeni pencere / Yeni gizli pencere |
+| `Ctrl+1` … `Ctrl+9` | İlgili numaralı sekmeye geç |
+| `Ctrl+Shift+V` / `Ctrl+Shift+X` | Dikey Sekmeleri aç-kapat / Bölünmüş Ekran (Split View) |
+| `Ctrl+Alt+R` | Okuyucu Modu (Reader View) |
+| `Shift+Esc` | Tarayıcı Görev Yöneticisi (RAM / CPU & Uyutma) |
+| `Ctrl+L` / `F5` / `Ctrl+R` | Adres çubuğuna odaklan / Sayfayı yenile |
+| `Alt+←` / `Alt+→` | Geri / İleri git |
+| `Ctrl+D` / `Ctrl+Shift+O` / `Ctrl+Shift+B` | Yer imi ekle / Yer imleri paneli / Yer imi çubuğu |
+| `Ctrl+H` / `Ctrl+Shift+J` / `Ctrl+Shift+E` | Geçmiş / İndirilenler / Eklentiler |
+| `Ctrl+Shift+L` | Sol Kenar Çubuğunu aç / gizle |
+| `Ctrl+F` / `Ctrl+S` / `Ctrl+P` / `Ctrl+U` | Sayfada ara / Farklı kaydet / Yazdır / Kaynak kod |
+| `Ctrl+Shift+S` / `Ctrl+Shift+Del` | Ekran görüntüsü al / Tarama verilerini temizle |
+| `Ctrl++` / `Ctrl+-` / `Ctrl+0` | Yakınlaştır / Uzaklaştır / %100 sıfırla |
+| `F11` / `ESC` | Tam ekran aç / çık |
+| `F12` / `Ctrl+Shift+I` / `Ctrl+Shift+C` | Geliştirici araçları / Sayfadan öğe seçici |
 
 ---
 
-*ED Browser — Geliştirici: [Erol Dizdar](https://eroldizdar.tr)*
+*ED Browser — Geliştirici: [Erol Dizdar](https://www.eroldizdar.tr/p/ed-browser.html) • [GitHub Releases](https://github.com/edizdar/ED-Browser/releases/latest) • [Gizlilik Raporu](https://github.com/edizdar/ED-Browser/blob/main/PRIVACY.md) • [Sürüm Notları](https://github.com/edizdar/ED-Browser/blob/main/CHANGELOG.md)*
