@@ -1,4 +1,4 @@
-# 📖 ED Browser v5.0.1 — Kullanım Kılavuzu & Rehber
+# 📖 ED Browser v5.0.2 — Kullanım Kılavuzu & Rehber
 
 > **Reklam yok, izleme yok, telemetri yok, gereksiz RAM tüketimi yok.**  
 > **WinForms (.NET 10) + Chromium (Edge WebView2)** motoruyla tam web uyumlu; **Yeniden Başlatmasız Anlık VPN + Kill Switch**, **Bölünmüş Ekran**, **Dikey Sekmeler & Sekme Grupları**, **Oturum Kurtarma**, **Chrome/Edge Eklenti Mağazası** ve **Ultra Düşük RAM Yönetimi** sunan açık kaynak Windows tarayıcısı.
@@ -34,8 +34,8 @@ ED Browser, v4/v5 nesliyle birlikte ağır Electron.js yapısından çıkıp **s
 | Özellik | Değer |
 | :--- | :--- |
 | **Motor & Arayüz** | WinForms (.NET 10) + Chromium (Edge WebView2 Runtime) |
-| **Kurulum Dosyası (Setup)** | `ED.Browser.Setup.5.0.1.exe` (**~3,76 MB**) |
-| **Taşınabilir Dosya (Portable)** | `ED.Browser.5.0.1.Portable.exe` (**~2,77 MB**) |
+| **Kurulum Dosyası (Setup)** | `ED.Browser.Setup.5.0.2.exe` (**~3,81 MB**) |
+| **Taşınabilir Dosya (Portable)** | `ED.Browser.5.0.2.Portable.exe` (**~2,83 MB**) |
 | **Gereksinimler** | Windows 10/11 (x64), Edge WebView2 Runtime, .NET 10 Desktop Runtime (x64) |
 | **Telemetri** | **Sıfır** — geliştiriciye veya üçüncü taraflara kullanım verisi gönderilmez ([PRIVACY.md](https://github.com/edizdar/ED-Browser/blob/main/PRIVACY.md)) |
 
@@ -49,7 +49,7 @@ ED Browser, v4/v5 nesliyle birlikte ağır Electron.js yapısından çıkıp **s
 
 ### 1. Setup (Kurulum) Sürümü Nereye Kaydeder?
 
-- `ED.Browser.Setup.5.0.1.exe` varsayılan olarak programı **`%LOCALAPPDATA%\EDBrowser`** klasörüne kurar ve yanına `installed.flag` adlı işaret dosyasını yazar.
+- `ED.Browser.Setup.5.0.2.exe` varsayılan olarak programı **`%LOCALAPPDATA%\EDBrowser`** klasörüne kurar ve yanına `installed.flag` adlı işaret dosyasını yazar.
 - Tarayıcı bu işareti gördüğünde tüm kişisel profil verilerinizi şu klasörde saklar:
   ```text
   %LOCALAPPDATA%\EDBrowser4
@@ -97,7 +97,7 @@ ED Browser, v4/v5 nesliyle birlikte ağır Electron.js yapısından çıkıp **s
 
 ## İlk Başlangıç ve Sürümler
 
-1. **İndirme:** [GitHub Releases](https://github.com/edizdar/ED-Browser/releases/latest) sayfasından `ED.Browser.Setup.5.0.1.exe` (kurulum) veya `ED.Browser.5.0.1.Portable.exe` (taşınabilir) dosyasını indirin.
+1. **İndirme:** [GitHub Releases](https://github.com/edizdar/ED-Browser/releases/latest) sayfasından `ED.Browser.Setup.5.0.2.exe` (kurulum) veya `ED.Browser.5.0.2.Portable.exe` (taşınabilir) dosyasını indirin.
 2. **Ana Sayfa ve Arama Motoru:** Sağ üstteki **`⋮` Menü → Ayarlar** (veya sol kenar çubuğu) üzerinden ana sayfanızı ve arama motorunuzu seçin.
 3. **Diğer Tarayıcıdan Geçiş:** Ayarlar veya İçe Aktarım üzerinden Chrome/Edge/Firefox yer imlerini (HTML) ve Chrome/Edge şifrelerini (CSV) içe aktarın.
 4. **Varsayılan Tarayıcı:** Ayarlar → **Windows Varsayılan Tarayıcı Yap** adımıyla sistem bağlantılarının ED Browser'da açılmasını sağlayabilirsiniz.
@@ -134,8 +134,13 @@ ED Browser, v4/v5 nesliyle birlikte ağır Electron.js yapısından çıkıp **s
 ## Yer İmleri
 
 - **Ekleme & Klasör Oluşturma:** Adres çubuğundaki ☆ yıldız ikonuna tıklayın veya `Ctrl+D` kullanın. Doğrudan açılan pencereden **`+ Yeni Klasör`** oluşturabilirsiniz.
-- **Sürükle-Bırak Yer İmi Çubuğu:** Doğrudan fare yakalamalı özel `BookmarkBarControl` sayesinde yer imlerini çubuk üzerinde pürüzsüzce sürükleyip sıralayabilir, klasörlerin içine taşıyabilir ve taşan öğelere `»` menüsünden ulaşabilirsiniz.
-- **Yer İmleri Paneli & Çubuğu:** `Ctrl+Shift+O` ile yönetim panelini açın, `Ctrl+Shift+B` ile yer imi çubuğunu gösterip gizleyin. HTML içe/dışa aktarma desteklenir.
+- **Tam Özellikli Yer İmleri Yöneticisi (`Ctrl+Shift+O`):** **`⋮` Menü → Yer İmleri Yöneticisi**, **Ayarlar → Genel → Yer İmlerini Yönet / Düzenle** veya Sağ Yer İmleri Panelindeki **`Yönet / Düzenle`** butonundan açılır. Sol tarafta klasör ağacı, sağ tarafta başlık/URL arama, **`+ Yer İmi`**, **`+ Klasör`**, **`Yukarı/Aşağı`**, **`Düzenle`**, **`Sil`** ve liste içi sürükle-bırak sıralama sunar.
+- **Yer İmi Çubuğu & Sürüklenebilir Klasör Menüsü:**
+  - Çubuk üzerindeki öğeler doğrudan fare yakalamalı `BookmarkBarControl` ile sürüklenip sıralanabilir ve klasörlerin içine bırakılabilir.
+  - Bir klasörü açtığınızda karşınıza çıkan **sürüklenebilir klasör menüsü (`BookmarkFolderPopup`)** içinde öğeleri yukarı/aşağı taşıyabilir, alt klasörlere bırakabilir veya yukarıdaki **Yer İmi Çubuğu üzerine sürükleyip** doğrudan çubuğa çıkarabilirsiniz.
+  - Çubuktaki herhangi bir klasöre sağ tıklayıp **`İçeriği Çubuğa Çıkar`** seçeneğiyle içindeki tüm öğeleri tek tıkla çubuğa dizebilirsiniz.
+  - Yer imi çubuğunu `Ctrl+Shift+B` veya `⋮` Menüdeki ayrı **`Yer İmi Çubuğunu Göster / Gizle`** satırından açıp kapatabilirsiniz.
+- **Otomatik Tarayıcı Algılama & Klasör Yapılı İçe/Dışa Aktarım:** Windows üzerindeki **Google Chrome, Microsoft Edge, Brave, Opera, Opera GX, Yandex ve Vivaldi** profillerinden tek tıkla yer imi çekebilir (`Doğrudan Yer İmi Çubuğuna aktar` seçeneğiyle), klasör yapısını koruyarak Netscape HTML / Chromium JSON / Firefox JSON içe aktarabilir ve tüm yer imlerini HTML olarak dışa aktarabilirsiniz.
 
 ---
 
@@ -259,7 +264,7 @@ ED Browser düşük RAM tüketimi için çok katmanlı bellek yönetimi uygular:
 | `Shift+Esc` | Tarayıcı Görev Yöneticisi (RAM / CPU & Uyutma) |
 | `Ctrl+L` / `F5` / `Ctrl+R` | Adres çubuğuna odaklan / Sayfayı yenile |
 | `Alt+←` / `Alt+→` | Geri / İleri git |
-| `Ctrl+D` / `Ctrl+Shift+O` / `Ctrl+Shift+B` | Yer imi ekle / Yer imleri paneli / Yer imi çubuğu |
+| `Ctrl+D` / `Ctrl+Shift+O` / `Ctrl+Shift+B` | Yer imi ekle / Yer İmleri Yöneticisi / Yer imi çubuğu |
 | `Ctrl+H` / `Ctrl+Shift+J` / `Ctrl+Shift+E` | Geçmiş / İndirilenler / Eklentiler |
 | `Ctrl+Shift+L` | Sol Kenar Çubuğunu aç / gizle |
 | `Ctrl+F` / `Ctrl+S` / `Ctrl+P` / `Ctrl+U` | Sayfada ara / Farklı kaydet / Yazdır / Kaynak kod |
