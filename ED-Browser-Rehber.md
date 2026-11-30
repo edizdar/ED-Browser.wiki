@@ -1,4 +1,4 @@
-# 📖 ED Browser v5.0.2 — Kullanım Kılavuzu & Rehber
+# 📖 ED Browser v5.0.3 — Kullanım Kılavuzu & Rehber
 
 > **Reklam yok, izleme yok, telemetri yok, gereksiz RAM tüketimi yok.**  
 > **WinForms (.NET 10) + Chromium (Edge WebView2)** motoruyla tam web uyumlu; **Yeniden Başlatmasız Anlık VPN + Kill Switch**, **Bölünmüş Ekran**, **Dikey Sekmeler & Sekme Grupları**, **Oturum Kurtarma**, **Chrome/Edge Eklenti Mağazası** ve **Ultra Düşük RAM Yönetimi** sunan açık kaynak Windows tarayıcısı.
@@ -34,8 +34,8 @@ ED Browser, v4/v5 nesliyle birlikte ağır Electron.js yapısından çıkıp **s
 | Özellik | Değer |
 | :--- | :--- |
 | **Motor & Arayüz** | WinForms (.NET 10) + Chromium (Edge WebView2 Runtime) |
-| **Kurulum Dosyası (Setup)** | `ED.Browser.Setup.5.0.2.exe` (**~3,81 MB**) |
-| **Taşınabilir Dosya (Portable)** | `ED.Browser.5.0.2.Portable.exe` (**~2,83 MB**) |
+| **Kurulum Dosyası (Setup)** | `ED.Browser.Setup.5.0.3.exe` (**~3,87 MB**) |
+| **Taşınabilir Dosya (Portable)** | `ED.Browser.5.0.3.Portable.exe` (**~2,88 MB**) |
 | **Gereksinimler** | Windows 10/11 (x64), Edge WebView2 Runtime, .NET 10 Desktop Runtime (x64) |
 | **Telemetri** | **Sıfır** — geliştiriciye veya üçüncü taraflara kullanım verisi gönderilmez ([PRIVACY.md](https://github.com/edizdar/ED-Browser/blob/main/PRIVACY.md)) |
 
@@ -49,7 +49,7 @@ ED Browser, v4/v5 nesliyle birlikte ağır Electron.js yapısından çıkıp **s
 
 ### 1. Setup (Kurulum) Sürümü Nereye Kaydeder?
 
-- `ED.Browser.Setup.5.0.2.exe` varsayılan olarak programı **`%LOCALAPPDATA%\EDBrowser`** klasörüne kurar ve yanına `installed.flag` adlı işaret dosyasını yazar.
+- `ED.Browser.Setup.5.0.3.exe` varsayılan olarak programı **`%LOCALAPPDATA%\EDBrowser`** klasörüne kurar ve yanına `installed.flag` adlı işaret dosyasını yazar.
 - Tarayıcı bu işareti gördüğünde tüm kişisel profil verilerinizi şu klasörde saklar:
   ```text
   %LOCALAPPDATA%\EDBrowser4
@@ -97,7 +97,7 @@ ED Browser, v4/v5 nesliyle birlikte ağır Electron.js yapısından çıkıp **s
 
 ## İlk Başlangıç ve Sürümler
 
-1. **İndirme:** [GitHub Releases](https://github.com/edizdar/ED-Browser/releases/latest) sayfasından `ED.Browser.Setup.5.0.2.exe` (kurulum) veya `ED.Browser.5.0.2.Portable.exe` (taşınabilir) dosyasını indirin.
+1. **İndirme:** [GitHub Releases](https://github.com/edizdar/ED-Browser/releases/latest) sayfasından `ED.Browser.Setup.5.0.3.exe` (kurulum) veya `ED.Browser.5.0.3.Portable.exe` (taşınabilir) dosyasını indirin.
 2. **Ana Sayfa ve Arama Motoru:** Sağ üstteki **`⋮` Menü → Ayarlar** (veya sol kenar çubuğu) üzerinden ana sayfanızı ve arama motorunuzu seçin.
 3. **Diğer Tarayıcıdan Geçiş:** Ayarlar veya İçe Aktarım üzerinden Chrome/Edge/Firefox yer imlerini (HTML) ve Chrome/Edge şifrelerini (CSV) içe aktarın.
 4. **Varsayılan Tarayıcı:** Ayarlar → **Windows Varsayılan Tarayıcı Yap** adımıyla sistem bağlantılarının ED Browser'da açılmasını sağlayabilirsiniz.
@@ -127,6 +127,10 @@ ED Browser, v4/v5 nesliyle birlikte ağır Electron.js yapısından çıkıp **s
 - **Site Güvenlik & İstisna Menüsü (Kilit İkonu):**
   - 🔒 HTTPS güvenli bağlantı / ⚠️ HTTP bağlantı / 🌐 Yeni Sekme durumu gösterir.
   - Kilit ikonuna tıklayarak yalnızca o site için **Reklam Engelleyiciyi Duraklatabilir** veya **HTTPS-Only İstisnası** ekleyebilirsiniz.
+- **Yerinde Sayfa Çevirisi (`A文` Simgesi & Sağ Tık):**
+  - Adres çubuğunun sağındaki **`A文` Çevir** simgesine sol tıklayarak sayfayı tek tıkla **Türkçe**ye, sağ tıklayarak 9 dilden dilediğinize (İngilizce, Almanca, Fransızca, İspanyolca, Rusça, Arapça, İtalyanca, Japonca) sayfa düzenini bozmadan yerinde çevirebilirsiniz.
+  - Çeviri sonrası üstte açılan çubuktan **`Orijinali Göster`** veya **`Dil Değiştir`** kullanabilirsiniz; seçili metni sağ tıklayıp **`Seçili Metni Türkçe'ye Çevir`** seçerek sağ altta kopyalanabilir anlık çeviri kartı açabilirsiniz.
+- **Araç Çubuğu Açıklama İpuçları:** Tüm adres çubuğu ve araç çubuğu simgelerinin üzerine fareyle geldiğinizde odak çalmayan tema uyumlu açıklama kutuları görünür.
 - **Yakınlaştırma Kontrolleri:** Adres çubuğunun hemen yanında yer alan **`− %100 +`** kontrolleriyle veya `Ctrl++` / `Ctrl+-` / `Ctrl+0` kısayollarıyla sayfa ölçeğini anlık değiştirebilirsiniz.
 
 ---
@@ -186,7 +190,7 @@ ED Browser, tarayıcıyı **yeniden başlatmaya gerek kalmadan** yerel `LocalVpn
 ## Chromium Eklenti Mağazası
 
 - `CoreWebView2` eklenti altyapısı sayesinde **`Ctrl+Shift+E`** veya araç çubuğundaki Eklentiler butonundan gerçek Chromium eklentileri yönetilebilir:
-  - **Chrome Web Store** ve **Microsoft Edge Add-ons** sayfalarında üstte tek tıkla **`ED Browser'a Ekle`** çubuğu belirir.
+  - **Chrome Web Store** ve **Microsoft Edge Add-ons** sayfalarında hem sayfa içindeki **`Chrome'a Ekle` / `Al`** butonuyla hem üstte açılan **`ED Browser'a Ekle`** çubuğuyla tek tıkla eklenti kurulabilir.
   - Yerel **`.crx` (CRX2/CRX3)**, **`.zip`** paketleri veya açık eklenti klasörü yüklenebilir.
   - Yüklenen eklentilerin popup ikonları araç çubuğunda görünür ve buradan açılabilir.
 
@@ -243,6 +247,7 @@ ED Browser düşük RAM tüketimi için çok katmanlı bellek yönetimi uygular:
 ## Geçmiş, İndirmeler, Ekran Görüntüsü ve Görünüm
 
 - **Modern `⋮` Menü & Sol Kenar Çubuğu (`Ctrl+Shift+L`):** Opera/Yandex tarzı isteğe bağlı sol kenar çubuğu; sayfa alanına tıklanınca otomatik kapanan modern `⋮` menüsü.
+- **Tam Chrome Tarzı Sağ Tık Menüsü:** Bağlantıyı Yeni/Gizli Pencerede Aç ve Yer İmine Ekle; Resmi Panoya Kopyala ve Farklı Kaydet; Video PiP; Seçili Metni Çevir / Web'de Ara; Yazı alanında Düz Metin Olarak Yapıştır; Sayfayı Çevir, Kaydet, Yazdır, PDF ve İncele (`F12`).
 - **Ekran Görüntüsü (`Ctrl+Shift+S`):** Araç çubuğundan tek tıkla tüm sayfa veya seçili alan olarak kaydetme.
 - **Sayfada Ara (`Ctrl+F`) & Kaydet (`Ctrl+S` / PDF) & Yazdır (`Ctrl+P`):** Sayfa içi arama, HTML/PDF olarak kaydetme ve yazdırma.
 - **Tam Ekran (`F11` / `ESC`):** Araç çubuğundaki Tam Ekran butonu veya `F11`.
