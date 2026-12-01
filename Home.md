@@ -1,4 +1,4 @@
-# 🌐 ED Browser v5.1.0 Wiki
+# 🌐 ED Browser v5.1.1 Wiki
 
 **ED Browser**; **WinForms (.NET 10)** ve **Chromium (Microsoft Edge WebView2)** tabanlı, **sıfır telemetrili**, ultra düşük RAM tüketimli açık kaynak Windows web tarayıcısıdır.
 
@@ -15,8 +15,8 @@
 
 | Sürüm | Dosya | Boyut | Veri Kayıt Klasörü |
 | :--- | :--- | :--- | :--- |
-| 🛠️ **Kurulum (Setup)** | `ED.Browser.Setup.5.1.0.exe` | **~3,96 MB** | `%LOCALAPPDATA%\EDBrowser4` |
-| 🎒 **Taşınabilir (Portable)** | `ED.Browser.5.1.0.Portable.exe` | **~2,97 MB** | `<exe_klasörü>\EDBrowserData\` *(salt okunurysa `%LOCALAPPDATA%\EDBrowser4`)* |
+| 🛠️ **Kurulum (Setup)** | `ED.Browser.Setup.5.1.1.exe` | **~3,98 MB** | `%LOCALAPPDATA%\EDBrowser4` |
+| 🎒 **Taşınabilir (Portable)** | `ED.Browser.5.1.1.Portable.exe` | **~2,99 MB** | `<exe_klasörü>\EDBrowserData\` *(salt okunurysa `%LOCALAPPDATA%\EDBrowser4`)* |
 
 > Her iki sürümde de ayarlar, yer imleri, şifreler, eklentiler ve sekmeler kalıcı olarak diske kaydedilir; yalnızca **Gizli Pencere (`Ctrl+Shift+P`)** diske veri yazmaz.
 
@@ -24,7 +24,7 @@
 
 ## 🔗 Proje Bağlantıları
 
-- 🚀 **[Son Sürümü İndir (v5.1.0)](https://github.com/edizdar/ED-Browser/releases/latest)**
+- 🚀 **[Son Sürümü İndir (v5.1.1)](https://github.com/edizdar/ED-Browser/releases/latest)**
 - 🔒 **[Gizlilik & Şeffaflık Raporu (`PRIVACY.md`)](https://github.com/edizdar/ED-Browser/blob/main/PRIVACY.md)**
 - 📋 **[Sürüm Notları (`CHANGELOG.md`)](https://github.com/edizdar/ED-Browser/blob/main/CHANGELOG.md)**
 - 🌍 **[Web Sayfası (`eroldizdar.tr`)](https://www.eroldizdar.tr/p/ed-browser.html)**
