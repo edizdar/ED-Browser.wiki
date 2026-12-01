@@ -1,4 +1,4 @@
-### 🌐 ED Browser v5.0.4
+### 🌐 ED Browser v5.0.5
 
 - [🏠 Ana Sayfa](Home)
 - [📖 Kullanım Rehberi](ED-Browser-Rehber)
@@ -13,7 +13,7 @@
 
 ### 🔗 Bağlantılar
 
-- [📥 İndir (v5.0.4)](https://github.com/edizdar/ED-Browser/releases/latest)
+- [📥 İndir (v5.0.5)](https://github.com/edizdar/ED-Browser/releases/latest)
 - [🔒 Gizlilik (PRIVACY.md)](https://github.com/edizdar/ED-Browser/blob/main/PRIVACY.md)
 - [📋 Sürüm Notları](https://github.com/edizdar/ED-Browser/blob/main/CHANGELOG.md)
 - [🌍 eroldizdar.tr](https://www.eroldizdar.tr/p/ed-browser.html)
