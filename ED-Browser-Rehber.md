@@ -1,4 +1,4 @@
-# 📖 ED Browser v5.2.10 — Kullanım Kılavuzu & Rehber
+# 📖 ED Browser v5.2.11 — Kullanım Kılavuzu & Rehber
 
 > **Reklam yok, izleme yok, telemetri yok, gereksiz RAM tüketimi yok.**  
 > **WinForms (.NET 10) + Chromium (Edge WebView2)** motoruyla tam web uyumlu; **Yeniden Başlatmasız Anlık VPN + Kill Switch**, **Bölünmüş Ekran**, **Dikey Sekmeler & Sekme Grupları**, **Oturum Kurtarma**, **Chrome/Edge Eklenti Mağazası** ve **Ultra Düşük RAM Yönetimi** sunan açık kaynak Windows tarayıcısı.
@@ -34,8 +34,8 @@ ED Browser, v4/v5 nesliyle birlikte ağır Electron.js yapısından çıkıp **s
 | Özellik | Değer |
 | :--- | :--- |
 | **Motor & Arayüz** | WinForms (.NET 10) + Chromium (Edge WebView2 Runtime) |
-| **Kurulum Dosyası (Setup)** | `ED.Browser.Setup.5.2.10.exe` (**~4,08 MB**) |
-| **Taşınabilir Dosya (Portable)** | `ED.Browser.5.2.10.Portable.exe` (**~3,09 MB**) |
+| **Kurulum Dosyası (Setup)** | `ED.Browser.Setup.5.2.11.exe` (**~4,08 MB**) |
+| **Taşınabilir Dosya (Portable)** | `ED.Browser.5.2.11.Portable.exe` (**~3,09 MB**) |
 | **Gereksinimler** | Windows 10/11 (x64), Edge WebView2 Runtime, .NET 10 Desktop Runtime (x64) |
 | **Telemetri** | **Sıfır** — geliştiriciye veya üçüncü taraflara kullanım verisi gönderilmez ([PRIVACY.md](https://github.com/edizdar/ED-Browser/blob/main/PRIVACY.md)) |
 
@@ -49,7 +49,7 @@ ED Browser, v4/v5 nesliyle birlikte ağır Electron.js yapısından çıkıp **s
 
 ### 1. Setup (Kurulum) Sürümü Nereye Kaydeder?
 
-- `ED.Browser.Setup.5.2.10.exe` varsayılan olarak programı **`%LOCALAPPDATA%\EDBrowser`** klasörüne kurar ve yanına `installed.flag` adlı işaret dosyasını yazar.
+- `ED.Browser.Setup.5.2.11.exe` varsayılan olarak programı **`%LOCALAPPDATA%\EDBrowser`** klasörüne kurar ve yanına `installed.flag` adlı işaret dosyasını yazar.
 - Tarayıcı bu işareti gördüğünde tüm kişisel profil verilerinizi şu klasörde saklar:
   ```text
   %LOCALAPPDATA%\EDBrowser4
@@ -97,7 +97,7 @@ ED Browser, v4/v5 nesliyle birlikte ağır Electron.js yapısından çıkıp **s
 
 ## İlk Başlangıç ve Sürümler
 
-1. **İndirme:** [GitHub Releases](https://github.com/edizdar/ED-Browser/releases/latest) sayfasından `ED.Browser.Setup.5.2.10.exe` (kurulum) veya `ED.Browser.5.2.10.Portable.exe` (taşınabilir) dosyasını indirin.
+1. **İndirme:** [GitHub Releases](https://github.com/edizdar/ED-Browser/releases/latest) sayfasından `ED.Browser.Setup.5.2.11.exe` (kurulum) veya `ED.Browser.5.2.11.Portable.exe` (taşınabilir) dosyasını indirin.
 2. **Ana Sayfa ve Arama Motoru:** Sağ üstteki **`⋮` Menü → Ayarlar** (veya sol kenar çubuğu) üzerinden ana sayfanızı ve arama motorunuzu seçin.
 3. **Diğer Tarayıcıdan Geçiş:** Ayarlar veya İçe Aktarım üzerinden Chrome/Edge/Firefox yer imlerini (HTML) ve Chrome/Edge şifrelerini (CSV) içe aktarın.
 4. **Varsayılan Tarayıcı:** Ayarlar → **Windows Varsayılan Tarayıcı Yap** adımıyla sistem bağlantılarının ED Browser'da açılmasını sağlayabilirsiniz.
